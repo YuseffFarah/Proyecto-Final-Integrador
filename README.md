@@ -179,6 +179,6 @@ En la situación actual, los alumnos reportan fallas en equipos de cómputo, pro
 
 ## Conclusión
 
-El trabajo realizado en esta actividad permite contar con una propuesta de diseño y planificación clara, estructurada y realista para el sistema web de gestión de incidencias del Tecnológico de Software, a partir de los requerimientos definidos en la Actividad 11. A través de la descripción general de la solución, los diagramas, los bocetos de interfaz y la matriz de relación con los requerimientos, se establece cómo funcionará la plataforma para atender las fallas en activos y dar seguimiento a su estado sin contradicciones entre sus partes.
+Con la estructuración de este proyecto se logra traducir la problemática operativa del mantenimiento de activos en una propuesta de software viable, segura y escalable dentro del alcance académico establecido. La integración de controles de acceso por rol, validación de integridad en la base de datos y priorización automática según el respaldo estudiantil permite dar trazabilidad completa a cada incidencia desde su registro hasta su resolución.
 
-Asimismo, la organización de las actividades por prioridad y dependencia, el reparto equilibrado de responsabilidades entre los tres integrantes y el registro de las modificaciones necesarias ofrecen una ruta ordenada para comenzar la programación en localhost con control de versiones en GitHub. De este modo, el equipo dispone de una guía concreta y verificable para avanzar hacia la implementación y pruebas del proyecto.
+Finalmente, el cronograma definido y el reparto de responsabilidades en las áreas de base de datos, backend y frontend proporcionan al equipo una guía precisa para desarrollar, probar en localhost y validar cada módulo del sistema sin inconsistencias.
