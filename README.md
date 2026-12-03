@@ -23,7 +23,7 @@ El presente proyecto tiene como propósito diseñar y planificar una aplicación
 
 **Problema que resolverá:** La falta de un canal directo para reportar fallas, la ausencia de visibilidad sobre su estado de atención y el retraso en el mantenimiento de los activos universitarios.
 
-**Resultado esperado:** Al finalizar el proyecto, el equipo contará con un sistema web funcional y probado en localhost, con su respectivo diseño de base de datos garantizando la integridad de la información, y desplegado como prueba en un servicio de nube de nivel gratuito. El sistema permitirá que un alumno cree o respalde un reporte y consulte su estado, mientras que el personal encargado podrá visualizar las incidencias ordenadas por prioridad y actualizar su estado.
+**Resultado esperado:** Al finalizar el proyecto, el equipo contará con un sistema web funcional y probado en localhost, con su respectivo diseño de base de datos garantizando la integridad de la información. El sistema permitirá que un alumno cree o respalde un reporte y consulte su estado, mientras que el personal encargado podrá visualizar las incidencias ordenadas por prioridad y actualizar su estado.
 
 ## 2. Identificación de usuarios y necesidades
 
