@@ -141,7 +141,7 @@ En la situación actual, los alumnos reportan fallas en equipos de cómputo, pro
 ### 6.4. Interacción de los usuarios con la solución
 
 - **Alumno:** Se registra o inicia sesión, consulta los activos disponibles, revisa si ya hay reportes abiertos de la falla para sumarse a uno existente o crear un reporte nuevo vinculado al activo, y consulta el estado de los reportes filtrándose por estado.
-- **Personal encargado:** Inicia sesión con su rol, consulta la lista de reportes ordenada por prioridad para ubicar lo más urgente, revisa el detalle de cada reporte y actualiza su estado para que los alumnos vean el avance de inmediato.
+- **Personal encargado:** Inicia sesión con su rol, despues consulta la lista de reportes ordenada por prioridad para ubicar lo más urgente, revisa el detalle de cada reporte y actualiza su estado para que los alumnos vean el avance de inmediato.
 
 ## 7. Organización y priorización de actividades
 
@@ -174,6 +174,6 @@ En la situación actual, los alumnos reportan fallas en equipos de cómputo, pro
 
 ## Conclusión
 
-El trabajo realizado en esta actividad permite contar con una propuesta de diseño y planificación clara, estructurada y realista para el sistema web de gestión de incidencias del Tecnológico de Software, a partir de los requerimientos definidos en la Actividad 11. A través de la descripción general de la solución, los diagramas, los bocetos de interfaz y la matriz de relación con los requerimientos, se establece cómo funcionará la plataforma para atender las fallas en activos y dar seguimiento a su estado sin contradicciones entre sus partes.
+El trabajo realizado en esta actividad permite contar con una propuesta de diseño y planificación clara, estructurada y realista para el sistema web de gestión de incidencias del Tecnológico de Software, a partir de los requerimientos definidos en la Actividad 11. A través de la descripción general de la solución, los diagramas, los bocetos de interfaz y la matriz de relación con los requerimientos, se establece cómo funcionará la plataforma para atender las fallas en los activos y dar seguimiento a su estado sin contradicciones entre sus partes.
 
 Asimismo, la organización de las actividades por prioridad y dependencia, el reparto equilibrado de responsabilidades entre los tres integrantes y el registro de las modificaciones necesarias ofrecen una ruta ordenada para comenzar la programación en localhost con control de versiones en GitHub. De este modo, el equipo dispone de una guía concreta y verificable para avanzar hacia la implementación y pruebas del proyecto.
