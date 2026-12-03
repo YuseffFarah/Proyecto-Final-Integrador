@@ -173,6 +173,47 @@ En la situación actual, los alumnos reportan fallas en equipos de cómputo, pro
 
 ## 9. Tecnologías utilizadas
 
+## Frontend (Interfaz web)
+
+Es la capa visual con la que interactúan los alumnos y el personal encargado desde cualquier navegador web (computadora o celular) mediante un diseño responsivo.
+
+Sus principales funciones son:
+
+* Mostrar las pantallas de registro e inicio de sesión.
+* Permitir la consulta de los activos institucionales registrados.
+* Mostrar los reportes abiertos de un activo para que el alumno pueda sumarse a uno existente.
+* Mostrar el formulario para registrar reportes nuevos con descripción de falla.
+* Visualizar el listado, filtrado y estado actual de los reportes en tiempo real.
+* Proporcionar el panel administrativo ordenado por prioridad para que el personal encargado actualice los estados.
+
+---
+
+## Backend (Servidor web)
+
+Es el encargado de procesar toda la lógica del sistema y gestionar las peticiones enviadas desde el Frontend.
+
+Sus principales funciones son:
+
+* Recibir solicitudes del Frontend y validar la información ingresada.
+* Verificar la autenticación de los usuarios mediante contraseñas cifradas y controlar los permisos según su rol (Alumno o Personal encargado).
+* Generar folios únicos para cada reporte nuevo con estado inicial **Recibido**.
+* Evitar reportes duplicados y validar que cada alumno pueda sumarse una sola vez a un mismo reporte.
+* Calcular automáticamente el nivel de prioridad (**Baja**, **Media** o **Alta**) según la cantidad de respaldos.
+* Actualizar el estado de las incidencias y consultar o guardar la información en la base de datos.
+
+---
+
+## Base de datos
+
+Es la capa encargada de almacenar y organizar de forma persistente y segura toda la información del sistema, garantizando la integridad de los datos mediante las tablas `usuarios`, `activos`, `reportes` y `respaldos`.
+
+Sus principales funciones son:
+
+* Almacenar los datos de los usuarios registrados, sus credenciales cifradas y su rol asignado.
+* Mantener el catálogo de activos institucionales vinculados a los reportes (evitando reportes sin activo asociado).
+* Registrar cada incidencia con su folio único, descripción, fecha, estado y contador de respaldos.
+* Controlar el registro de adhesiones por alumno para impedir respaldos duplicados sobre un mismo reporte.
+
 - **Editor de código:** Visual Studio Code
 - **Control de versiones:** Git y GitHub
 - **Entorno de ejecución:** localhost
