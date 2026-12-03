@@ -173,50 +173,41 @@ En la situación actual, los alumnos reportan fallas en equipos de cómputo, pro
 
 ## 9. Tecnologías utilizadas
 
-## Frontend (Interfaz web)
+Considerando las limitaciones de presupuesto cero, el tiempo disponible del curso y la ejecución principal en entorno local (`localhost`), el proyecto se desarrolla utilizando las siguientes tecnologías gratuitas y ligeras:
 
-Es la capa visual con la que interactúan los alumnos y el personal encargado desde cualquier navegador web (computadora o celular) mediante un diseño responsivo.
+### Frontend (Interfaz web)
 
-Sus principales funciones son:
+Es la capa visual con la que interactúan los alumnos y el personal encargado desde cualquier navegador web mediante un diseño responsivo.
 
-* Mostrar las pantallas de registro e inicio de sesión.
-* Permitir la consulta de los activos institucionales registrados.
-* Mostrar los reportes abiertos de un activo para que el alumno pueda sumarse a uno existente.
-* Mostrar el formulario para registrar reportes nuevos con descripción de falla.
-* Visualizar el listado, filtrado y estado actual de los reportes en tiempo real.
-* Proporcionar el panel administrativo ordenado por prioridad para que el personal encargado actualice los estados.
+* **HTML5 y CSS3 (Flexbox / Grid):** Estructuración semántica de las vistas y adaptación responsiva para pantallas de celular y computadora sin depender de herramientas pesadas.
+* **JavaScript:** Validación básica en los formularios e interactividad en las vistas de consulta y filtrado.
+* **Jinja2 (motor de plantillas de Flask):** Renderizado dinámico de los reportes, niveles de prioridad y paneles según el rol del usuario.
 
 ---
 
-## Backend (Servidor web)
+### Backend (Servidor web)
 
 Es el encargado de procesar toda la lógica del sistema y gestionar las peticiones enviadas desde el Frontend.
 
-Sus principales funciones son:
-
-* Recibir solicitudes del Frontend y validar la información ingresada.
-* Verificar la autenticación de los usuarios mediante contraseñas cifradas y controlar los permisos según su rol (Alumno o Personal encargado).
-* Generar folios únicos para cada reporte nuevo con estado inicial **Recibido**.
-* Evitar reportes duplicados y validar que cada alumno pueda sumarse una sola vez a un mismo reporte.
-* Calcular automáticamente el nivel de prioridad (**Baja**, **Media** o **Alta**) según la cantidad de respaldos.
-* Actualizar el estado de las incidencias y consultar o guardar la información en la base de datos.
+* **Python 3:** Lenguaje principal del servidor por su sintaxis clara, legibilidad y rapidez de desarrollo.
+* **Flask:** Microframework ligero en Python para gestionar rutas, sesiones autenticadas, control de permisos por rol (Alumno y Personal encargado), generación de folios únicos y cálculo automático de prioridad.
+* **Werkzeug Security (`generate_password_hash` / `check_password_hash`):** Módulo integrado para cifrar el 100 % de las contraseñas antes de almacenarlas, cumpliendo con el requerimiento de seguridad (`RNF-01`).
 
 ---
 
-## Base de datos
+### Base de datos
 
-Es la capa encargada de almacenar y organizar de forma persistente y segura toda la información del sistema, garantizando la integridad de los datos mediante las tablas `usuarios`, `activos`, `reportes` y `respaldos`.
+Es la capa encargada de almacenar y organizar de forma persistente toda la información del sistema (`usuarios`, `activos`, `reportes` y `respaldos`).
 
-Sus principales funciones son:
+* **SQLite:** Motor de base de datos relacional ligero y gratuito que funciona mediante un archivo local sin requerir configuración de servidores externos, ideal para pruebas en `localhost` y control de integridad referencial (evitando reportes huérfanos y respaldos duplicados).
 
-* Almacenar los datos de los usuarios registrados, sus credenciales cifradas y su rol asignado.
-* Mantener el catálogo de activos institucionales vinculados a los reportes (evitando reportes sin activo asociado).
-* Registrar cada incidencia con su folio único, descripción, fecha, estado y contador de respaldos.
-* Controlar el registro de adhesiones por alumno para impedir respaldos duplicados sobre un mismo reporte.
+---
 
-- **Editor de código:** Visual Studio Code
-- **Control de versiones:** Git y GitHub
-- **Entorno de ejecución:** localhost
+### Entorno de desarrollo y control de versiones
+
+* **Editor de código:** Visual Studio Code.
+* **Control de versiones:** Git y GitHub (organizado por ramas de trabajo e integración en la rama `main`).
+* **Entorno de ejecución:** `localhost` mediante el servidor de desarrollo de Flask.
 
 ## Conclusión
 
