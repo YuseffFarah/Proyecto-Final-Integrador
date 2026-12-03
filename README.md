@@ -2,11 +2,13 @@
 
 ## Fundamentos de Computación
 
-**Grupo** 1A
+**Grupo** 1-A
 
 **Docente:** Ubaldo Narvaez Montoya
 
 **Integrantes:** · Farah Sánchez Yuseff Gael · Giraldo Lizama Jadiel Ernesto · Amairani Yamile Pacheco Uc
+
+**Asignatura:** Fundamentos de computación
 
 ## 1. Objetivo del proyecto
 
