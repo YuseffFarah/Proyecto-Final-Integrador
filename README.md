@@ -6,7 +6,7 @@
 
 **Docente:** Ubaldo Narvaez Montoya
 
-**Integrantes:** Farah Sánchez Yuseff Gael · Nombre 2 · Nombre 3
+**Integrantes:** Farah Sánchez Yuseff Gael · Nombre 2 · Giraldo Lizama Jadiel Ernesto
 
 ## 1. Objetivo del proyecto
 
