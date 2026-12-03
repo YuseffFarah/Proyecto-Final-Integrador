@@ -10,6 +10,9 @@
 
 **Asignatura:** Fundamentos de computación
 
+#Introducción
+El presente proyecto tiene como propósito diseñar y planificar una aplicación web de gestión de incidencias para los activos del Tecnológico de Software, con el fin de ofrecer un canal directo entre los alumnos y el personal encargado del mantenimiento. En este documento se establecen los objetivos, el perfil de los usuarios, los requerimientos funcionales y no funcionales, el alcance de la solución, la organización de actividades y la distribución de responsabilidades del equipo para su implementación.
+
 ## 1. Objetivo del proyecto
 
 **Objetivo general:** Desarrollar un sistema de gestión de incidencias vinculado a la base de datos de activos de la universidad, dirigido a los alumnos y al personal de la empresa colaboradora, con el fin de optimizar el canal de comunicación, reducir los tiempos de respuesta y evitar el deterioro mayor de los equipos institucionales.
